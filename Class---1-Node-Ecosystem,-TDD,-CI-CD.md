@@ -1,5 +1,7 @@
 ## Why would you want to run JavaScript code outside of a browser?
 
+The reason to run JS code outside of a browser is create and work with CLI.That is how most developers interact with npm.
+
 Running JavaScript without/outside a browser means you are using node.js technology to execute your JavaScript code. This type of usage of javascript typically refers to backend programming where your javascript code will interact with your database and can be used to create RESTful APIs.
 
 resours : https://www.quora.com/
@@ -13,6 +15,20 @@ A module is any file or directory in the node_modules directory that can be load
 __Since modules are not required to have a package.json file, not all modules are packages. Only modules that have a package.json file are also packages__
 
 ## What does the node package manager do?
+
+* Adapt packages of code for your apps, or incorporate packages as they are.
+* Download standalone tools you can use right away.
+* Run packages without downloading using npx.
+* Share code with any npm user, anywhere.
+* Restrict code to specific developers.
+* Create Orgs (organizations) to coordinate package maintenance, coding, and developers.
+* Form virtual teams by using Orgs.
+* Manage multiple versions of code and code dependencies.
+* Update applications easily when underlying code is updated.
+* Discover multiple ways to solve the same puzzle.
+* Find other developers who are working on similar problems and projects.
+
+resourse : https://docs.npmjs.com/about-npm/index.html
 
 npm is included as a recommended feature in Node.js installer. npm consists of a command line client that interacts with a remote registry. It allows users to consume and distribute JavaScript modules that are available on the registry. Packages on the registry are in CommonJS format and include a metadata file in JSON format. Over 477,000 packages are available on the main npm registry.The registry has no vetting process for submission, which means that packages found there can be low quality, insecure, or malicious.Instead, npm relies on user reports to take down packages if they violate policies by being low quality, insecure or malicious. npm exposes statistics including number of downloads and number of depending packages to assist developers in judging the quality of packages.
 
