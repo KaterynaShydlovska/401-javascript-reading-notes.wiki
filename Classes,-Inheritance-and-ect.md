@@ -11,6 +11,7 @@ resource: https://www.codica.com/blog/test-driven-development-benefits/
 
 It necessitates a lot of time and effort up front, which can make development feel slow to begin with. Focusing on the simplest design now and not thinking ahead can mean major refactoring requirements. It's difficult to write good tests that cover the essentials and avoid the superfluous.terEach() in a test suite?
 
+```
 module.exports = {
 
   before(browser) {
@@ -58,6 +59,7 @@ module.exports = {
   }
 
 };
+```
 
 Lastly, quoting the DOCs:
 
