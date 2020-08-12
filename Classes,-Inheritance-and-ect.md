@@ -14,30 +14,51 @@ It necessitates a lot of time and effort up front, which can make development fe
 module.exports = {
 
   before(browser) {
+
     // > this will get run only ONCE, before all the tests <
+
   },
+
   beforeEach(browser) {
+
     // > this will get run before every test case <
   }
 
+
   tags: ['your', 'tags', 'go', 'here'],
+
   'Test Case No.1': (browser) => {
+
      // > this test does something here <
+
   },
+
   'Test Case No.2': (browser) => {
+
      // > this test does something else here <
+
   },
+
   'Test Case No.3': (browser) => {
+
      // > this test does something else here <
+
   },
 
   afterEach(browser) {
+
     // > this will get run after every test case <
+
   },
+
   after(browser) {
+
     // > this will get run ONCE, after all tests have run <
+
   }
+
 };
+
 Lastly, quoting the DOCs:
 
 The before and after will run before and after the execution of the test suite respectively (in our case, the test-file), while beforeEach and afterEach are ran before and after each test case (test step).
