@@ -7,7 +7,9 @@
 resource: https://www.codica.com/blog/test-driven-development-benefits/
 
 
-### In what case would you need to use beforeEach() or afIt necessitates a lot of time and effort up front, which can make development feel slow to begin with. Focusing on the simplest design now and not thinking ahead can mean major refactoring requirements. It's difficult to write good tests that cover the essentials and avoid the superfluous.terEach() in a test suite?
+### In what case would you need to use beforeEach() or afterEach() in a test suite?
+
+It necessitates a lot of time and effort up front, which can make development feel slow to begin with. Focusing on the simplest design now and not thinking ahead can mean major refactoring requirements. It's difficult to write good tests that cover the essentials and avoid the superfluous.terEach() in a test suite?
 
 module.exports = {
 
