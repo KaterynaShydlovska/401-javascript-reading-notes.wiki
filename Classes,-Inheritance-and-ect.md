@@ -83,7 +83,7 @@ The static keyword defines a static method for a class. Static methods aren't ca
 Higher-order functions allow us to abstract over actions, not just values. They come in several forms. For example, we can have functions that create new functions.
 
 
-function greaterThan(n) {
+```function greaterThan(n) {
 
   return m => m > n;
 
@@ -118,6 +118,7 @@ noisy(Math.min)(3, 2, 1);
 // → calling with [3, 2, 1]
 
 // → called with [3, 2, 1] , returned 1
+```
 
 resource : https://eloquentjavascript.net/05_higher_order.html
 
