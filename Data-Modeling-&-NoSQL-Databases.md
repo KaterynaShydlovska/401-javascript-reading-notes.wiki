@@ -1,8 +1,7 @@
 ### Why would a developer choose to make data models?
 
 Search Results
-Featured snippet from the web
-Models promote consensus among developers, customers and other stakeholders. A data model also promotes agreement on vocabulary and jargon. The model highlights the chosen terms so that they can be driven forward into software artifacts. The resulting software becomes easier to maintain and extend
+Data models accelerate development, reduce maintenance, increase application quality, and lower execution risks. It is basically the blueprint for a building, outlining all of the details that will result in the proper operation of the application.
 
 
 ### What purpose do CRUD operations serve?
