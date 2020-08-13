@@ -41,7 +41,8 @@ _MongoDB_ - MongoDB is an open source database management system (DBMS) that use
 _Mongoose_ - Mongoose is an Object Data Modeling (ODM) library for MongoDB and Node. js. It manages relationships between data, provides schema validation, and is used to translate between objects in code and the representation of those objects in MongoDB
 
 
-__document_record_ - in SQL db. a row in a table, a new entry that has values for the fields we defined in the schema
+_record_ - in SQL db. a row in a table, a new entry that has values for the fields we defined in the schema
+
 _document_ - in NoSQL db, its what a collection is comprised of (similar to rows in table)
 
 _Object Relation Mapping (ORM)_ - Object Relational Mapping (ORM) is the technique of accessing a relational database using an object-oriented programming language. Object Relational Mapping is a way for our Javascript programs to manage database data by "mapping" database tables to classes and instances of classes to rows in those tables.
