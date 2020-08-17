@@ -25,8 +25,7 @@ Swagger allows you to describe the structure of your APIs so that machines can r
 
 ![Using HTTP Methods for RESTful Services](https://www.restapitutorial.com/lessons/httpmethods.html)
 
-| Request | Methods
-|         |
+| List of HTTP Request methods| 
 | Method  | Description	 | Has body? |
 |-------  |   -----------|  ----------------------------------------------------------------------------------------------------------------
 | CONNECT | This specification reserves the method name CONNECT for use with a proxy that can dynamically switch to being a tunnel (e.g. SSL tunneling).| No |
