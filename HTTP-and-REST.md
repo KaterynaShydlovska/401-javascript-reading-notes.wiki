@@ -23,7 +23,15 @@ The key abstraction of information in REST is a resource. Any information that c
 
 Swagger allows you to describe the structure of your APIs so that machines can read them. by reading your API’s structure, we can automatically build beautiful and interactive API documentation. We can also automatically generate client libraries for your API in many languages and explore other possibilities like automated testing. Swagger does this by asking your API to return a YAML or JSON that contains a detailed description of your entire API. 
 
-![Using HTTP Methods for RESTful Services](https://www.restapitutorial.com/lessons/httpmethods.html)
+Below is a table summarizing recommended return values of the primary HTTP methods in combination with the resource URIs:
+
+| HTTP | Verb	CRUD |	Entire Collection (e.g. /customers) | Specific Item (e.g. /customers/{id}) |
+------- ------------- -------------------------------------- -------------------------------------------------------------------------------
+| POST | Create	201 (Created), 'Location' header with link to /customers/{id} containing new ID. | 404 (Not Found), 409 (Conflict) if resource already exists..|
+GET	Read	200 (OK), list of customers. Use pagination, sorting and filtering to navigate big lists.	200 (OK), single customer. 404 (Not Found), if ID not found or invalid.
+PUT	Update/Replace	405 (Method Not Allowed), unless you want to update/replace every resource in the entire collection.	200 (OK) or 204 (No Content). 404 (Not Found), if ID not found or invalid.
+PATCH	Update/Modify	405 (Method Not Allowed), unless you want to modify the collection itself.	200 (OK) or 204 (No Content). 404 (Not Found), if ID not found or invalid.
+DELETE	Delete	405 (Method Not Allowed), unless you want to delete the whole collection—not often desirable.	200 (OK). 404 (Not Found), if ID not found or invalid.
 
 | List of HTTP Request methods| 
 | Method  | Description	 | Has body? |
