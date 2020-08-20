@@ -46,13 +46,21 @@ Subdocuments are documents embedded in other documents. In Mongoose, this means 
 In Mongoose, nested paths are subtly different from subdocuments. For example, below are two schemas: one with child as a subdocument, and one with child as a nested path.
 
 `// Subdocument`
+
 `const subdocumentSchema = new mongoose.Schema({`
+
   `child: new mongoose.Schema({ name: String, age: Number })`
+
 `});`
+
 `const Subdoc = mongoose.model('Subdoc', subdocumentSchema);`
 
 `// Nested path`
+
 `const nestedSchema = new mongoose.Schema({`
+
   `child: { name: String, age: Number }`
+
 `});`
+
 `const Nested = mongoose.model('Nested', nestedSchema);`
