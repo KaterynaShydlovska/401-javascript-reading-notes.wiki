@@ -2,11 +2,17 @@ Write the following steps in the correct order:
 
 
 1.Register your application to get a client_id and client_secret
+
 2.Ask the client if they want to sign in via a third party
+
 3.Receive authorization code
+
 4.Make a request to a third-party API endpoint
+
 5.Redirect to a third party authentication endpoint
+
 6.Make a request to the access token endpoint
+
 7.Receive access token
 
 
