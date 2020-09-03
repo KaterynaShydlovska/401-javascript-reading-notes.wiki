@@ -44,9 +44,9 @@ Upon disconnection, sockets leave all the channels they were part of automatical
 
 You can fetch the rooms the Socket was in by listening to the disconnecting event:
 
-`io.on('connection', socket => {`
+ `io.on('connection', socket => {`
 
-  `socket.on('disconnecting', () => {`
+   `socket.on('disconnecting', () => {`
 
     `const rooms = Object.keys(socket.rooms);`
 
