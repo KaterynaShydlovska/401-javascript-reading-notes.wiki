@@ -8,7 +8,9 @@ Joining and leaving
 You can call join to subscribe the socket to a given channel:
 
 `io.on('connection', socket => {`
+
   `socket.join('some room');`
+
 `});`
 
 And then simply use to or in (they are the same) when broadcasting or emitting:
@@ -24,12 +26,15 @@ Sample use cases
 broadcast data to each device / tab of a given user
 
 `io.on('connection', async (socket) => {`
+
   `const userId = await fetchUserId(socket);`
 
   `socket.join(userId);`
 
   `// and then later`
+
   `io.to(userId).emit('hi');`
+
 `});`
 
 
@@ -40,13 +45,21 @@ Upon disconnection, sockets leave all the channels they were part of automatical
 You can fetch the rooms the Socket was in by listening to the disconnecting event:
 
 `io.on('connection', socket => {`
+
   `socket.on('disconnecting', () => {`
+
     `const rooms = Object.keys(socket.rooms);`
+
     `// the rooms array contains at least the socket ID`
+
   `});`
 
   `socket.on('disconnect', () => {`
+
     `// socket.rooms === {}`
+
   `});`
+
 `});`
+
 
