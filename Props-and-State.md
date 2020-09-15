@@ -2,7 +2,8 @@ Components can refer to other components in their output. This lets us use the s
 
 For example, we can create an App component that renders Welcome many times:
 
-```function Welcome(props) {
+```javascript
+function Welcome(props) {
   return <h1>Hello, {props.name}</h1>;
 }
 function App() {
@@ -17,7 +18,8 @@ function App() {
 ReactDOM.render(
   <App />,
 document.getElementById('root')
-);```
+);
+```
 
 
 Converting a Function to a Class
