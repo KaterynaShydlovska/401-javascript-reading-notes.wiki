@@ -41,13 +41,15 @@ Delete the remaining empty function declaration.
 
 HTML form elements work a little bit differently from other DOM elements in React, because form elements naturally keep some internal state. For example, this form in plain HTML accepts a single name:
 
-```<form>
+```javascript
+<form>
      <label>
       Name:
       <input type="text" name="name" />
     </label>
     <input type="submit" value="Submit" />
-   </form>```
+   </form>
+```
 
 
 
