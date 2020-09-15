@@ -2,35 +2,37 @@ Components can refer to other components in their output. This lets us use the s
 
 For example, we can create an App component that renders Welcome many times:
 
-`function Welcome(props) {`
-  `return <h1>Hello, {props.name}</h1>;`
-`}`
+**`function Welcome(props) {`**
 
-`function App() {`
+  **`return <h1>Hello, {props.name}</h1>;`**
 
-  `return (`
+**`}`**
 
-    `<div>`
+**`function App() {`**
 
-      `<Welcome name="Sara" />`
+  **`return (`**
 
-      `<Welcome name="Cahal" />`
+    **`<div>`**
 
-      `<Welcome name="Edite" />`
+      **`<Welcome name="Sara" />`**
 
-    `</div>`
+      **`<Welcome name="Cahal" />`**
 
-  `);`
+      **`<Welcome name="Edite" />`**
 
-`}`
+    **`</div>`**
 
-`ReactDOM.render(`
+  **`);`**
 
-  `<App />,`
+**`}`**
 
-  `document.getElementById('root')`
+**`ReactDOM.render(`**
 
-`);`
+  **`<App />,`**
+
+  **`document.getElementById('root')`**
+
+**`);`**
 
 
 Converting a Function to a Class
@@ -52,18 +54,18 @@ Delete the remaining empty function declaration.
 
 HTML form elements work a little bit differently from other DOM elements in React, because form elements naturally keep some internal state. For example, this form in plain HTML accepts a single name:
 
-`<form>`
+**`<form>`**
 
-  `<label>`
+  **`<label>`**
 
-    `Name:`
+    **`Name:`**
 
-    `<input type="text" name="name" />`
+    **`<input type="text" name="name" />`**
 
-  `</label>`
+  **`</label>`**
 
-  `<input type="submit" value="Submit" />`
+  **`<input type="submit" value="Submit" />`**
 
-`</form>`
+**`</form>`**
 
 This form has the default HTML form behavior of browsing to a new page when the user submits the form. If you want this behavior in React, it just works. But in most cases, it’s convenient to have a JavaScript function that handles the submission of the form and has access to the data that the user entered into the form. The standard way to achieve this is with a technique called “controlled components”.
